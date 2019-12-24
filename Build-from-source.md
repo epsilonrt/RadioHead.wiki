@@ -7,7 +7,7 @@ To build from sources you must do the following:
     sudo apt update
     sudo apt install build-essential pkg-config cmake libpiduino-dev piduino-utils
     git clone https://github.com/epsilonrt/RadioHead.git
-    cd RadioHead
+    cd RadioHead/piduino
     mkdir cmake-build-Release
     cd cmake-build-Release
     cmake ..
@@ -17,7 +17,7 @@ To build from sources you must do the following:
 
 To uninstall:
 
-     cd cmake-build-Release
+     cd piduino/cmake-build-Release
      sudo make uninstall
 
 ## Debian packages
